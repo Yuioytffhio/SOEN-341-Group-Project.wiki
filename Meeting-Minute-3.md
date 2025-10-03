@@ -1,7 +1,7 @@
 ## Meeting Minutes 3
 
 ### October 2nd - 2025-10-02
-**Attendees:** Nadine, Hiba, Lojaine, Raf, Marc, Thomas, Siam & Patel
+**Attendees:** Nadine, Hiba, Lojaine, Raph, Marc, Thomas, Siam & Patel
 
 **Agenda:**
 - Deploy the React Project into the main branch. 
