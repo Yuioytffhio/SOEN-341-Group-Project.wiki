@@ -1,6 +1,6 @@
 ## Meeting Minutes 2
-### Septembre 25th - 2025-09-25
-**Attendees:** Nadine, Hiba, Lojaine, Raf, Marc, Thomas, Siam & Patel
+### September 25th - 2025-09-25
+**Attendees:** Nadine, Hiba, Lojaine, Raph, Marc, Thomas, Siam & Patel
 
 **Agenda:**
 - Separating epic stories into user stories and user stories into tasks.
