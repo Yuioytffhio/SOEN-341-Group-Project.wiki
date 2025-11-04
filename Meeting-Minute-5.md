@@ -1,6 +1,6 @@
 ## Meeting Minutes 5
 
-### Novermber 16th - 2025-11-16
+### October 16th - 2025-10-16
 **Attendees:** Nadine, Hiba, Lojaine, Raph, Marc, Thomas, Siam & Patel
 
 Type: call
