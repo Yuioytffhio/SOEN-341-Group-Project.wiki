@@ -13,10 +13,10 @@
 - The Admin side is still in progress, with ongoing work focused on data management and interface integration.
 - The Organizer side is also in progress. Key features such as event creation, attendee tracking, and QR validation have their frontend implemented.
 - The team agreed that organizers should have the ability to view, edit, or delete their events after creation, to improve control and usability.
-- Members discussed the upcoming implementation of GitHub Actions to automate build and testing processes, ensuring smoother deployment.
+- Members discussed the upcoming implementation of GitHub Actions to automate build and testing to ensure smoother deployment.
 - Everyone confirmed that development is progressing steadily toward Sprint 4 milestones.
 
 **Next Step:**
 - Implement edit and delete functionality for organizer events.
-- Set up and test GitHub Actions to streamline CI/CD workflows.
+- Set up and test GitHub Actions.
 - Prepare for the Sprint 4 planning meeting and finalize any pending Sprint 3 tasks.
