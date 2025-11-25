@@ -1,6 +1,6 @@
 ## Meeting Minutes 8
 
-###November 6th - 2025-11-06
+### November 6th - 2025-11-06
 **Attendees:** Nadine, Hiba, Lojaine, Raph, Marc, Thomas, Siam & Patel
 
 **Agenda:**
