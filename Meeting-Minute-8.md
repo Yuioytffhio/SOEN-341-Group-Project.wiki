@@ -20,4 +20,9 @@
 - Each story now includes a short description, clear acceptance criteria, and links (where relevant) to related frontend components.
 
 <b>New Map Feature – Discussion & User Stories</b>
-- The team discussed the new Map feature, focusing on how events and locations will be represented and validated. The following user stories and acceptance criteria were defined (and documented in GitHub):
+- The team discussed the new Map feature, focusing on how events and locations will be represented and validated. The new feature's user stories and acceptance criteria were defined (and documented in GitHub)
+
+<b>Next step</b>
+- Begin implementation of Sprint 4 user stories based on the new breakdown and assignments on GitHub.
+- Prioritize development of the Map feature and ensure acceptance criteria are testable.
+- Continue to refine and update GitHub issues as work progresses (linking commits and pull requests to user stories).
