@@ -1,9 +1,11 @@
 **MVC Architectural System Diagram**
-<img width="2170" height="1100" alt="mvc_diagram" src="https://github.com/user-attachments/assets/a2bec7f9-a448-4f42-a1dd-175affed4162" />
+<img width="1085" height="591" alt="Drawing" src="https://github.com/user-attachments/assets/cd749fa3-33ce-4b0e-aef7-0a679d649dac" />
+
 
 **UML Diagram**
 
-<img width="819" height="459" alt="image" src="https://github.com/user-attachments/assets/45f8c205-e472-44b9-9887-7684d416a312" />
+<img width="1583" height="866" alt="image" src="https://github.com/user-attachments/assets/688cadd9-1d83-4ef7-89d1-dfa64c9f2f74" />
+
 
 **Student-side Class Diagram**
 
