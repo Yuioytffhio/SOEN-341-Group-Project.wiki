@@ -4,7 +4,7 @@
 
 **UML Diagram**
 
-<img width="1085" height="591" alt="image" src="https://github.com/user-attachments/assets/688cadd9-1d83-4ef7-89d1-dfa64c9f2f74" />
+<img width="1085" height="575" alt="image" src="https://github.com/user-attachments/assets/688cadd9-1d83-4ef7-89d1-dfa64c9f2f74" />
 
 
 **Student-side Class Diagram**
