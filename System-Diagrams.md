@@ -9,5 +9,6 @@
 
 **Student-side Class Diagram**
 
-<img width="354" height="458" alt="image" src="https://github.com/user-attachments/assets/5547b740-05c9-4696-b1a9-cb82f4fc64d6" />
+<img width="618" height="799" alt="image" src="https://github.com/user-attachments/assets/5ca04389-5a63-4a31-8f90-aa6bf0b3547a" />
+
 
